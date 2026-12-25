@@ -48,7 +48,7 @@
   # needs to know nixhost exists. Same pattern, same reasoning, as nixlxc's own single nixhost
   # input.
   inputs.nixhost = {
-    url = "git+https://git.corbet.ch/corbet-nix/nixhost-corbet-ch.git";
+    url = "git+https://git.corbet.ch/corbet-nix/nixhost.git";
     inputs.nixpkgs.follows = "nixpkgs";
   };
 
@@ -129,7 +129,7 @@
 
       # ── IDENTITY AND GEOMETRY ─────────────────────────────────────────────────────────────
       # The monitor registry and output layouts USED to live here; they moved to the published
-      # sibling repo nixdisplay (github.com/corbet-nix/nixdisplay-corbet-ch), which now owns the
+      # sibling repo nixdisplay (github.com/corbet-nix/nixdisplay), which now owns the
       # `nixdisplay.{monitors,layouts,dynamicOutputs}` namespace and their checks. modules/session.
       # nix reads `nixdisplay.layouts` defensively through `lib.probeFact` (never an input on that
       # domain), so a host that composes nixdesktop without nixdisplay evaluates fine and simply
@@ -295,7 +295,7 @@
         # panel from `packages.x86_64-linux.cbar`, which the consumer names.
         cbar = ./home/cbar.nix;
 
-        # kanshi moved to nixdisplay (github.com/corbet-nix/nixdisplay-corbet-ch), alongside the
+        # kanshi moved to nixdisplay (github.com/corbet-nix/nixdisplay), alongside the
         # `nixdisplay.{monitors,layouts,dynamicOutputs}` tables it generates its profiles from.
 
         waybar = ./home/waybar.nix;
