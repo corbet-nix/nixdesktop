@@ -552,7 +552,7 @@ whenever the rules change, so a live switch takes effect without a reboot.
 | `programs.cbar.systemd` | bool | `false` | Install a systemd user service that starts the daemon and reloads it on configuration change. |
 | `programs.cbar.style` | lines or path | `""` | The stylesheet to apply to cbar; empty writes no file. |
 | `programs.cbar.config` | null or JSON value | `null` | The panel configuration, serialised to `config.json`; null writes no file. |
-| `programs.cbar.launcher` | null or JSON value | `null` | The integrated launcher's configuration, serialised to `launcher.json`; null writes no file. |
+| `programs.cbar.launcher` | null or JSON value | `null` | The integrated launcher's configuration, serialised to `launcher.json` ([what it takes](https://git.corbet.ch/corbet-fsl/cbar/src/branch/main/docs/Launcher-matrix.md)); null writes no file. |
 | `programs.cbar.scripts` | attrs of lines | `{}` | Executable helper scripts written below the cbar config directory's `scripts/` subdirectory. |
 | `programs.cbar.assets` | attrs of lines | `{}` | Non-executable companion files written below the cbar config directory. |
 | `programs.cbar.configDir` | str | computed (read-only) | The cbar configuration directory. |
