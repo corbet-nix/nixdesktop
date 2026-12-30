@@ -379,6 +379,14 @@
           }).callPackage
             ./pkgs/cbar
             { };
+        # cterm: the released terminal for a non-NixOS host, unchanged (see pkgs/cterm). FSL-1.1-ALv2, as cbar above.
+        cterm =
+          (import nixpkgs {
+            system = "x86_64-linux";
+            config.allowUnfreePredicate = pkg: nixpkgs.lib.getName pkg == "cterm";
+          }).callPackage
+            ./pkgs/cterm
+            { };
       };
 
       # ── CHECKS ────────────────────────────────────────────────────────────────────────────
