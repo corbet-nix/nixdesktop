@@ -379,13 +379,13 @@
           }).callPackage
             ./pkgs/cbar
             { };
-        # cterm: the released terminal for a non-NixOS host, unchanged (see pkgs/cterm). FSL-1.1-ALv2, as cbar above.
-        cterm =
+        # ctrm: the released terminal for a non-NixOS host, unchanged (see pkgs/ctrm). FSL-1.1-ALv2, as cbar above.
+        ctrm =
           (import nixpkgs {
             system = "x86_64-linux";
-            config.allowUnfreePredicate = pkg: nixpkgs.lib.getName pkg == "cterm";
+            config.allowUnfreePredicate = pkg: nixpkgs.lib.getName pkg == "ctrm";
           }).callPackage
-            ./pkgs/cterm
+            ./pkgs/ctrm
             { };
       };
 
